@@ -38,13 +38,13 @@ namespace CsharpMoonOcrDemo
 
                 // 初始化中文引擎
                 Console.WriteLine("\n正在初始化中文 OCR 引擎...");
-                using (var chineseEngine = new MoonEngine(detPath, chineseRecPath, chineseDictPath, clsPath, false))
+                using (var chineseEngine = new MoonEngine(detPath, chineseRecPath, chineseDictPath, clsPath, true))
                 {
                     Console.WriteLine("中文引擎初始化成功！");
 
                     // 初始化英文引擎
                     Console.WriteLine("\n正在初始化英文 OCR 引擎...");
-                    using (var englishEngine = new MoonEngine(detPath, englishRecPath, englishDictPath, clsPath, false))
+                    using (var englishEngine = new MoonEngine(detPath, englishRecPath, englishDictPath, clsPath, true))
                     {
                         Console.WriteLine("英文引擎初始化成功！");
 

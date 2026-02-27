@@ -292,6 +292,69 @@ using (var engine = new MoonEngine(
 
 ---
 
+## 重要提示：输入图片格式要求
+
+### 风险说明
+
+`OCR_Detect_Engine` 和 `MoonRunOcr` 函数**默认输入是 3 通道 RGB 彩图**。如果在调用前不对输入图片进行通道分析，可能导致以下问题：
+
+| 输入格式 | 直接传入的后果 |
+|---------|---------------|
+| 灰度图 (8位) | 颜色通道错位，识别结果乱码 |
+| 32位 RGBA 图 | Alpha 通道被误读为颜色，识别错误 |
+| 1位二值图 | 完全无法识别 |
+
+### 解决方案
+
+#### 方案一：使用 MoonEngine 类（C# 推荐）
+
+`MoonEngine.cs` 已封装自动转换逻辑，内部使用 `Format24bppRgb` 锁定图片格式：
+
+```csharp
+BitmapData bmpData = bmp.LockBits(rect, ImageLockMode.ReadOnly, PixelFormat.Format24bppRgb);
+```
+
+#### 方案二：直接调用 MoonRunOcr 函数
+
+如果需要直接调用底层函数，必须在应用端进行通道分析：
+
+```csharp
+// 在调用前检查并转换图片格式
+private static Bitmap Ensure24bppRgb(Bitmap source)
+{
+    if (source.PixelFormat == PixelFormat.Format24bppRgb)
+        return source;
+
+    // 创建 24bppRgb 格式的新图片
+    Bitmap target = new Bitmap(source.Width, source.Height, PixelFormat.Format24bppRgb);
+    using (Graphics g = Graphics.FromImage(target))
+    {
+        g.DrawImage(source, 0, 0, source.Width, source.Height);
+    }
+    return target;
+}
+
+// 使用前先转换
+using (Bitmap bmp24 = Ensure24bppRgb(originalBmp))
+{
+    var results = engine.Run(bmp24);
+}
+```
+
+#### 方案三：扩展 C++ 端支持
+
+可以在 C++ 端添加自动通道转换逻辑，但这会增加额外的性能开销。
+
+### 总结
+
+| 使用方式 | 是否需要手动处理 |
+|---------|-----------------|
+| `MoonEngine.Run()` | 自动处理 |
+| `MoonRunOcr()` 直接调用 | 必须确保输入为 24bppRgb |
+| `OCR_Detect_Engine()` |  必须确保输入为 24bppRgb |
+
+---
+
 ## 常见问题
 
 ### Q: 编译报错找不到 paddle_inference.lib
@@ -300,8 +363,8 @@ A: 确保已正确下载 Paddle Inference 并配置附加库目录
 ### Q: 模型加载失败
 A: 检查模型路径是否正确，确保 `inference.pdmodel` 或 `inference.pdiparams` 文件存在
 
-### Q: 识别结果为空
-A: 检查字典文件是否正确，尝试使用模型自带的字典
+### Q: 识别结果为空或乱码
+A: 检查字典文件是否正确，尝试使用模型自带的字典；**同时检查输入图片格式是否为 24 位彩图**
 
 ---
 

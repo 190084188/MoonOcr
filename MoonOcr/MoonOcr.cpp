@@ -19,6 +19,7 @@ extern "C" __declspec(dllexport) void* OCR_Init_Engine(const char* detDir, const
 }
 extern "C" __declspec(dllexport) MoonPageResult* OCR_Detect_Engine(void* engineHandle, unsigned char* dataPtr, int img_h, int img_w) {
     if (!engineHandle || !dataPtr) return nullptr;
+    // 计算步长，RGB彩图默认一行像素为宽度的3倍，通道为3
     int stride = img_w * 3;
     return MoonRunOcr(engineHandle, dataPtr, img_w, img_h, stride, 3);
 }
