@@ -27,10 +27,22 @@ PaddleOCR::PaddleOCR(const PaddleOCRParams &params) : params_(params) {
   }
   CreatePipeline();
 };
+
 std::vector<std::unique_ptr<BaseCVResult>>
 PaddleOCR::Predict(const std::vector<std::string> &input) {
   return pipeline_infer_->Predict(input);
 }
+
+std::vector<std::unique_ptr<BaseCVResult>>
+PaddleOCR::Predict(const std::vector<cv::Mat>& images) {
+    // 同样进行安全转型
+    OCRPipeline* pipe = dynamic_cast<OCRPipeline*>(pipeline_infer_.get());
+    if (pipe) {
+        return pipe->Predict(images);
+    }
+    return {};
+}
+
 void PaddleOCR::CreatePipeline() {
   pipeline_infer_ = std::unique_ptr<BasePipeline>(
       new OCRPipeline(ToOCRPipelineParams(params_)));

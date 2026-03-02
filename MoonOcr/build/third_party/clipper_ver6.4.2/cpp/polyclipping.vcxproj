@@ -1,0 +1,239 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{18967CC7-E4D4-34B2-8850-E80ACF32C2E1}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>polyclipping</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\CppProjects\MoonOcr\MoonOcr\build\third_party\clipper_ver6.4.2\cpp\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">polyclipping.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">polyclipping</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.dll</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\CppProjects\MoonOcr\MoonOcr\build\third_party\clipper_ver6.4.2\cpp\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">polyclipping.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">polyclipping</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.dll</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</GenerateManifest>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\CppProjects\paddle_inference_3.0_cpu\paddle\include;D:\opencv\build\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\protobuf\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\glog\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\gflags\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\xxhash\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\zlib\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\onnxruntime\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\paddle2onnx\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\yaml-cpp\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\openvino\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\tbb\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\boost;D:\CppProjects\paddle_inference_3.0_cpu\third_party\eigen3;D:\CppProjects\MoonOcr\MoonOcr;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\mklml\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\onednn\include;D:\CppProjects\MoonOcr\MoonOcr\build\third_party\clipper_ver6.4.2\cpp;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /bigobj</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <OpenMPSupport>true</OpenMPSupport>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;USE_MKL;GOOGLE_GLOG_DLL_DECL=;STATIC_LIB;YAML_CPP_STATIC_DEFINE;CMAKE_INTDIR="Debug";polyclipping_EXPORTS</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;USE_MKL;GOOGLE_GLOG_DLL_DECL=;STATIC_LIB;YAML_CPP_STATIC_DEFINE;CMAKE_INTDIR=\"Debug\";polyclipping_EXPORTS</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\CppProjects\paddle_inference_3.0_cpu\paddle\include;D:\opencv\build\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\protobuf\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\glog\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\gflags\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\xxhash\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\zlib\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\onnxruntime\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\paddle2onnx\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\yaml-cpp\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\openvino\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\tbb\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\boost;D:\CppProjects\paddle_inference_3.0_cpu\third_party\eigen3;D:\CppProjects\MoonOcr\MoonOcr;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\mklml\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\onednn\include;D:\CppProjects\MoonOcr\MoonOcr\build\third_party\clipper_ver6.4.2\cpp;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\CppProjects\paddle_inference_3.0_cpu\paddle\include;D:\opencv\build\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\protobuf\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\glog\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\gflags\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\xxhash\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\zlib\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\onnxruntime\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\paddle2onnx\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\yaml-cpp\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\openvino\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\tbb\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\boost;D:\CppProjects\paddle_inference_3.0_cpu\third_party\eigen3;D:\CppProjects\MoonOcr\MoonOcr;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\mklml\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\onednn\include;D:\CppProjects\MoonOcr\MoonOcr\build\third_party\clipper_ver6.4.2\cpp;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PreLinkEvent>
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message>Auto build dll exports</Message>
+      <Command>setlocal
+cd D:\CppProjects\MoonOcr\MoonOcr\build\third_party\clipper_ver6.4.2\cpp
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+"D:\Program Files\CMake\bin\cmake.exe" -E __create_def D:/CppProjects/MoonOcr/MoonOcr/build/third_party/clipper_ver6.4.2/cpp/polyclipping.dir/Debug/exports.def D:/CppProjects/MoonOcr/MoonOcr/build/third_party/clipper_ver6.4.2/cpp/polyclipping.dir/Debug//objects.txt
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PreLinkEvent>
+    <Link>
+      <AdditionalDependencies>kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>D:/CppProjects/paddle_inference_3.0_cpu/paddle/lib;D:/CppProjects/paddle_inference_3.0_cpu/paddle/lib/$(Configuration);D:/CppProjects/paddle_inference_3.0_cpu/third_party/install/zlib/lib;D:/CppProjects/paddle_inference_3.0_cpu/third_party/install/zlib/lib/$(Configuration);D:/CppProjects/paddle_inference_3.0_cpu/third_party/install/protobuf/lib;D:/CppProjects/paddle_inference_3.0_cpu/third_party/install/protobuf/lib/$(Configuration);D:/CppProjects/paddle_inference_3.0_cpu/third_party/install/glog/lib;D:/CppProjects/paddle_inference_3.0_cpu/third_party/install/glog/lib/$(Configuration);D:/CppProjects/paddle_inference_3.0_cpu/third_party/install/gflags/lib;D:/CppProjects/paddle_inference_3.0_cpu/third_party/install/gflags/lib/$(Configuration);D:/CppProjects/paddle_inference_3.0_cpu/third_party/install/xxhash/lib;D:/CppProjects/paddle_inference_3.0_cpu/third_party/install/xxhash/lib/$(Configuration);D:/CppProjects/paddle_inference_3.0_cpu/third_party/install/onnxruntime/lib;D:/CppProjects/paddle_inference_3.0_cpu/third_party/install/onnxruntime/lib/$(Configuration);D:/CppProjects/paddle_inference_3.0_cpu/third_party/install/paddle2onnx/lib;D:/CppProjects/paddle_inference_3.0_cpu/third_party/install/paddle2onnx/lib/$(Configuration);D:/CppProjects/paddle_inference_3.0_cpu/third_party/install/yaml-cpp/lib;D:/CppProjects/paddle_inference_3.0_cpu/third_party/install/yaml-cpp/lib/$(Configuration);D:/CppProjects/paddle_inference_3.0_cpu/third_party/install/openvino/intel64;D:/CppProjects/paddle_inference_3.0_cpu/third_party/install/openvino/intel64/$(Configuration);D:/CppProjects/paddle_inference_3.0_cpu/third_party/install/tbb/lib;D:/CppProjects/paddle_inference_3.0_cpu/third_party/install/tbb/lib/$(Configuration);%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>D:/CppProjects/MoonOcr/MoonOcr/build/third_party/clipper_ver6.4.2/cpp/Debug/polyclipping.lib</ImportLibrary>
+      <ModuleDefinitionFile>D:/CppProjects/MoonOcr/MoonOcr/build/third_party/clipper_ver6.4.2/cpp/polyclipping.dir/Debug/exports.def</ModuleDefinitionFile>
+      <ProgramDataBaseFile>D:/CppProjects/MoonOcr/MoonOcr/build/third_party/clipper_ver6.4.2/cpp/Debug/polyclipping.pdb</ProgramDataBaseFile>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\CppProjects\paddle_inference_3.0_cpu\paddle\include;D:\opencv\build\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\protobuf\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\glog\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\gflags\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\xxhash\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\zlib\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\onnxruntime\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\paddle2onnx\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\yaml-cpp\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\openvino\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\tbb\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\boost;D:\CppProjects\paddle_inference_3.0_cpu\third_party\eigen3;D:\CppProjects\MoonOcr\MoonOcr;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\mklml\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\onednn\include;D:\CppProjects\MoonOcr\MoonOcr\build\third_party\clipper_ver6.4.2\cpp;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /bigobj</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <OpenMPSupport>true</OpenMPSupport>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;USE_MKL;GOOGLE_GLOG_DLL_DECL=;STATIC_LIB;YAML_CPP_STATIC_DEFINE;CMAKE_INTDIR="Release";polyclipping_EXPORTS</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;USE_MKL;GOOGLE_GLOG_DLL_DECL=;STATIC_LIB;YAML_CPP_STATIC_DEFINE;CMAKE_INTDIR=\"Release\";polyclipping_EXPORTS</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\CppProjects\paddle_inference_3.0_cpu\paddle\include;D:\opencv\build\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\protobuf\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\glog\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\gflags\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\xxhash\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\zlib\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\onnxruntime\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\paddle2onnx\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\yaml-cpp\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\openvino\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\tbb\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\boost;D:\CppProjects\paddle_inference_3.0_cpu\third_party\eigen3;D:\CppProjects\MoonOcr\MoonOcr;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\mklml\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\onednn\include;D:\CppProjects\MoonOcr\MoonOcr\build\third_party\clipper_ver6.4.2\cpp;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\CppProjects\paddle_inference_3.0_cpu\paddle\include;D:\opencv\build\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\protobuf\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\glog\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\gflags\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\xxhash\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\zlib\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\onnxruntime\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\paddle2onnx\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\yaml-cpp\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\openvino\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\tbb\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\boost;D:\CppProjects\paddle_inference_3.0_cpu\third_party\eigen3;D:\CppProjects\MoonOcr\MoonOcr;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\mklml\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\onednn\include;D:\CppProjects\MoonOcr\MoonOcr\build\third_party\clipper_ver6.4.2\cpp;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PreLinkEvent>
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message>Auto build dll exports</Message>
+      <Command>setlocal
+cd D:\CppProjects\MoonOcr\MoonOcr\build\third_party\clipper_ver6.4.2\cpp
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+"D:\Program Files\CMake\bin\cmake.exe" -E __create_def D:/CppProjects/MoonOcr/MoonOcr/build/third_party/clipper_ver6.4.2/cpp/polyclipping.dir/Release/exports.def D:/CppProjects/MoonOcr/MoonOcr/build/third_party/clipper_ver6.4.2/cpp/polyclipping.dir/Release//objects.txt
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PreLinkEvent>
+    <Link>
+      <AdditionalDependencies>kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>D:/CppProjects/paddle_inference_3.0_cpu/paddle/lib;D:/CppProjects/paddle_inference_3.0_cpu/paddle/lib/$(Configuration);D:/CppProjects/paddle_inference_3.0_cpu/third_party/install/zlib/lib;D:/CppProjects/paddle_inference_3.0_cpu/third_party/install/zlib/lib/$(Configuration);D:/CppProjects/paddle_inference_3.0_cpu/third_party/install/protobuf/lib;D:/CppProjects/paddle_inference_3.0_cpu/third_party/install/protobuf/lib/$(Configuration);D:/CppProjects/paddle_inference_3.0_cpu/third_party/install/glog/lib;D:/CppProjects/paddle_inference_3.0_cpu/third_party/install/glog/lib/$(Configuration);D:/CppProjects/paddle_inference_3.0_cpu/third_party/install/gflags/lib;D:/CppProjects/paddle_inference_3.0_cpu/third_party/install/gflags/lib/$(Configuration);D:/CppProjects/paddle_inference_3.0_cpu/third_party/install/xxhash/lib;D:/CppProjects/paddle_inference_3.0_cpu/third_party/install/xxhash/lib/$(Configuration);D:/CppProjects/paddle_inference_3.0_cpu/third_party/install/onnxruntime/lib;D:/CppProjects/paddle_inference_3.0_cpu/third_party/install/onnxruntime/lib/$(Configuration);D:/CppProjects/paddle_inference_3.0_cpu/third_party/install/paddle2onnx/lib;D:/CppProjects/paddle_inference_3.0_cpu/third_party/install/paddle2onnx/lib/$(Configuration);D:/CppProjects/paddle_inference_3.0_cpu/third_party/install/yaml-cpp/lib;D:/CppProjects/paddle_inference_3.0_cpu/third_party/install/yaml-cpp/lib/$(Configuration);D:/CppProjects/paddle_inference_3.0_cpu/third_party/install/openvino/intel64;D:/CppProjects/paddle_inference_3.0_cpu/third_party/install/openvino/intel64/$(Configuration);D:/CppProjects/paddle_inference_3.0_cpu/third_party/install/tbb/lib;D:/CppProjects/paddle_inference_3.0_cpu/third_party/install/tbb/lib/$(Configuration);%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>D:/CppProjects/MoonOcr/MoonOcr/build/third_party/clipper_ver6.4.2/cpp/Release/polyclipping.lib</ImportLibrary>
+      <ModuleDefinitionFile>D:/CppProjects/MoonOcr/MoonOcr/build/third_party/clipper_ver6.4.2/cpp/polyclipping.dir/Release/exports.def</ModuleDefinitionFile>
+      <ProgramDataBaseFile>D:/CppProjects/MoonOcr/MoonOcr/build/third_party/clipper_ver6.4.2/cpp/Release/polyclipping.pdb</ProgramDataBaseFile>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\CppProjects\MoonOcr\MoonOcr\third_party\clipper_ver6.4.2\cpp\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule D:/CppProjects/MoonOcr/MoonOcr/third_party/clipper_ver6.4.2/cpp/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"D:\Program Files\CMake\bin\cmake.exe" -SD:/CppProjects/MoonOcr/MoonOcr -BD:/CppProjects/MoonOcr/MoonOcr/build --check-stamp-file D:/CppProjects/MoonOcr/MoonOcr/build/third_party/clipper_ver6.4.2/cpp/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\CppProjects\MoonOcr\MoonOcr\build\CMakeFiles\3.31.6\CMakeCCompiler.cmake;D:\CppProjects\MoonOcr\MoonOcr\third_party\clipper_ver6.4.2\cpp\clipper.hpp;D:\CppProjects\MoonOcr\MoonOcr\third_party\clipper_ver6.4.2\cpp\polyclipping.pc.cmakein;D:\Program Files\CMake\share\cmake-3.31\Modules\CMakeCInformation.cmake;D:\Program Files\CMake\share\cmake-3.31\Modules\CMakeCommonLanguageInclude.cmake;D:\Program Files\CMake\share\cmake-3.31\Modules\CMakeLanguageInformation.cmake;D:\Program Files\CMake\share\cmake-3.31\Modules\Compiler\CMakeCommonCompilerMacros.cmake;D:\Program Files\CMake\share\cmake-3.31\Modules\Compiler\MSVC-C.cmake;D:\Program Files\CMake\share\cmake-3.31\Modules\Compiler\MSVC.cmake;D:\Program Files\CMake\share\cmake-3.31\Modules\Internal\CMakeCLinkerInformation.cmake;D:\Program Files\CMake\share\cmake-3.31\Modules\Internal\CMakeCommonLinkerInformation.cmake;D:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC-C.cmake;D:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC.cmake;D:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Windows-MSVC-C.cmake;D:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Windows-MSVC.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\CppProjects\MoonOcr\MoonOcr\build\third_party\clipper_ver6.4.2\cpp\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule D:/CppProjects/MoonOcr/MoonOcr/third_party/clipper_ver6.4.2/cpp/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"D:\Program Files\CMake\bin\cmake.exe" -SD:/CppProjects/MoonOcr/MoonOcr -BD:/CppProjects/MoonOcr/MoonOcr/build --check-stamp-file D:/CppProjects/MoonOcr/MoonOcr/build/third_party/clipper_ver6.4.2/cpp/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\CppProjects\MoonOcr\MoonOcr\build\CMakeFiles\3.31.6\CMakeCCompiler.cmake;D:\CppProjects\MoonOcr\MoonOcr\third_party\clipper_ver6.4.2\cpp\clipper.hpp;D:\CppProjects\MoonOcr\MoonOcr\third_party\clipper_ver6.4.2\cpp\polyclipping.pc.cmakein;D:\Program Files\CMake\share\cmake-3.31\Modules\CMakeCInformation.cmake;D:\Program Files\CMake\share\cmake-3.31\Modules\CMakeCommonLanguageInclude.cmake;D:\Program Files\CMake\share\cmake-3.31\Modules\CMakeLanguageInformation.cmake;D:\Program Files\CMake\share\cmake-3.31\Modules\Compiler\CMakeCommonCompilerMacros.cmake;D:\Program Files\CMake\share\cmake-3.31\Modules\Compiler\MSVC-C.cmake;D:\Program Files\CMake\share\cmake-3.31\Modules\Compiler\MSVC.cmake;D:\Program Files\CMake\share\cmake-3.31\Modules\Internal\CMakeCLinkerInformation.cmake;D:\Program Files\CMake\share\cmake-3.31\Modules\Internal\CMakeCommonLinkerInformation.cmake;D:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC-C.cmake;D:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC.cmake;D:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Windows-MSVC-C.cmake;D:\Program Files\CMake\share\cmake-3.31\Modules\Platform\Windows-MSVC.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\CppProjects\MoonOcr\MoonOcr\build\third_party\clipper_ver6.4.2\cpp\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="D:\CppProjects\MoonOcr\MoonOcr\third_party\clipper_ver6.4.2\cpp\clipper.cpp" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="D:\CppProjects\MoonOcr\MoonOcr\build\ZERO_CHECK.vcxproj">
+      <Project>{6E23E9BC-2E17-34FF-9590-EA4D37294FA9}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

@@ -1,0 +1,13 @@
+prefix=C:/Program Files/MoonOcr
+exec_prefix=C:/Program Files/MoonOcr
+libdir=C:/Program Files/MoonOcr/lib
+sharedlibdir=C:/Program Files/MoonOcr/lib
+includedir=C:/Program Files/MoonOcr/include/polyclipping
+
+Name: polyclipping
+Description: polygon clipping library
+Version: 
+
+Requires:
+Libs: -L${libdir} -L${sharedlibdir} -lpolyclipping
+Cflags: -I${includedir}

@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\CppProjects\MoonOcr\MoonOcr\build\CMakeFiles\a81e73018b8f6073b6b2b6a6ee123898\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{58E1C429-BB4A-3E4F-8D4E-24DCAD0C6EE4}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

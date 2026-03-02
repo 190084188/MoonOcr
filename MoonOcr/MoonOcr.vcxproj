@@ -127,8 +127,9 @@
       <ConformanceMode>true</ConformanceMode>
       <PrecompiledHeader>NotUsing</PrecompiledHeader>
       <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
-      <AdditionalIncludeDirectories>$(ProjectDir)include;D:\opencv\build\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(ProjectDir)include;$(ProjectDir);D:\opencv\build\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <LanguageStandard>stdcpp17</LanguageStandard>
     </ClCompile>
     <Link>
       <SubSystem>Windows</SubSystem>
@@ -139,7 +140,6 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClInclude Include="framework.h" />
     <ClInclude Include="include\paddle_analysis_config.h" />
     <ClInclude Include="include\paddle_api.h" />
     <ClInclude Include="include\paddle_inference_api.h" />
@@ -147,8 +147,8 @@
     <ClInclude Include="include\paddle_infer_declare.h" />
     <ClInclude Include="include\paddle_pass_builder.h" />
     <ClInclude Include="include\paddle_tensor.h" />
+    <ClInclude Include="include\polyclipping\clipper.hpp" />
     <ClInclude Include="MoonOcr.h" />
-    <ClInclude Include="pch.h" />
     <ClInclude Include="src\api\models\doc_img_orientation_classification.h" />
     <ClInclude Include="src\api\models\textline_orientation_classification.h" />
     <ClInclude Include="src\api\models\text_detection.h" />
@@ -192,12 +192,6 @@
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="MoonOcr.cpp" />
-    <ClCompile Include="pch.cpp">
-      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Create</PrecompiledHeader>
-      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
-      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
-      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Create</PrecompiledHeader>
-    </ClCompile>
     <ClCompile Include="src\api\models\doc_img_orientation_classification.cc" />
     <ClCompile Include="src\api\models\textline_orientation_classification.cc" />
     <ClCompile Include="src\api\models\text_detection.cc" />

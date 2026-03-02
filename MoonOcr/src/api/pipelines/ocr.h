@@ -65,6 +65,11 @@ public:
   std::vector<std::unique_ptr<BaseCVResult>>
   Predict(const std::vector<std::string> &input);
 
+  std::vector<std::unique_ptr<BaseCVResult>> Predict(const cv::Mat& image) {
+      return Predict(std::vector<cv::Mat>{image});
+  };
+  std::vector<std::unique_ptr<BaseCVResult>> Predict(const std::vector<cv::Mat>& images);
+
   void CreatePipeline();
   absl::Status CheckParams();
   static OCRPipelineParams ToOCRPipelineParams(const PaddleOCRParams &from);

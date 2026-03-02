@@ -1,0 +1,17 @@
+# CMake generation dependency list for this directory.
+D:/CppProjects/MoonOcr/MoonOcr/build/CMakeFiles/3.31.6/CMakeCCompiler.cmake
+D:/CppProjects/MoonOcr/MoonOcr/third_party/clipper_ver6.4.2/cpp/CMakeLists.txt
+D:/CppProjects/MoonOcr/MoonOcr/third_party/clipper_ver6.4.2/cpp/clipper.hpp
+D:/CppProjects/MoonOcr/MoonOcr/third_party/clipper_ver6.4.2/cpp/polyclipping.pc.cmakein
+D:/Program Files/CMake/share/cmake-3.31/Modules/CMakeCInformation.cmake
+D:/Program Files/CMake/share/cmake-3.31/Modules/CMakeCommonLanguageInclude.cmake
+D:/Program Files/CMake/share/cmake-3.31/Modules/CMakeLanguageInformation.cmake
+D:/Program Files/CMake/share/cmake-3.31/Modules/Compiler/CMakeCommonCompilerMacros.cmake
+D:/Program Files/CMake/share/cmake-3.31/Modules/Compiler/MSVC-C.cmake
+D:/Program Files/CMake/share/cmake-3.31/Modules/Compiler/MSVC.cmake
+D:/Program Files/CMake/share/cmake-3.31/Modules/Internal/CMakeCLinkerInformation.cmake
+D:/Program Files/CMake/share/cmake-3.31/Modules/Internal/CMakeCommonLinkerInformation.cmake
+D:/Program Files/CMake/share/cmake-3.31/Modules/Platform/Linker/Windows-MSVC-C.cmake
+D:/Program Files/CMake/share/cmake-3.31/Modules/Platform/Linker/Windows-MSVC.cmake
+D:/Program Files/CMake/share/cmake-3.31/Modules/Platform/Windows-MSVC-C.cmake
+D:/Program Files/CMake/share/cmake-3.31/Modules/Platform/Windows-MSVC.cmake

@@ -1,0 +1,20 @@
+# CMake generation dependency list for this directory.
+D:/CppProjects/MoonOcr/MoonOcr/third_party/abseil-cpp/CMake/AbseilDll.cmake
+D:/CppProjects/MoonOcr/MoonOcr/third_party/abseil-cpp/CMake/AbseilHelpers.cmake
+D:/CppProjects/MoonOcr/MoonOcr/third_party/abseil-cpp/CMakeLists.txt
+D:/CppProjects/MoonOcr/MoonOcr/third_party/abseil-cpp/absl/copts/AbseilConfigureCopts.cmake
+D:/CppProjects/MoonOcr/MoonOcr/third_party/abseil-cpp/absl/copts/GENERATED_AbseilCopts.cmake
+D:/Program Files/CMake/share/cmake-3.31/Modules/CMakeDependentOption.cmake
+D:/Program Files/CMake/share/cmake-3.31/Modules/CMakePackageConfigHelpers.cmake
+D:/Program Files/CMake/share/cmake-3.31/Modules/CMakeParseArguments.cmake
+D:/Program Files/CMake/share/cmake-3.31/Modules/CTest.cmake
+D:/Program Files/CMake/share/cmake-3.31/Modules/CTestUseLaunchers.cmake
+D:/Program Files/CMake/share/cmake-3.31/Modules/CheckCXXSourceCompiles.cmake
+D:/Program Files/CMake/share/cmake-3.31/Modules/CheckIncludeFileCXX.cmake
+D:/Program Files/CMake/share/cmake-3.31/Modules/CheckLibraryExists.cmake
+D:/Program Files/CMake/share/cmake-3.31/Modules/FindPackageHandleStandardArgs.cmake
+D:/Program Files/CMake/share/cmake-3.31/Modules/FindPackageMessage.cmake
+D:/Program Files/CMake/share/cmake-3.31/Modules/FindThreads.cmake
+D:/Program Files/CMake/share/cmake-3.31/Modules/GNUInstallDirs.cmake
+D:/Program Files/CMake/share/cmake-3.31/Modules/Internal/CheckSourceCompiles.cmake
+D:/Program Files/CMake/share/cmake-3.31/Modules/WriteBasicConfigVersionFile.cmake

@@ -1,0 +1,193 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{0A0ECA2B-C96B-3D6D-A4D6-26D5EDEC8563}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>absl_flags_private_handle_accessor</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\CppProjects\MoonOcr\MoonOcr\build\third_party\abseil-cpp\absl\flags\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">absl_flags_private_handle_accessor.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">absl_flags_private_handle_accessor</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\CppProjects\MoonOcr\MoonOcr\build\third_party\abseil-cpp\absl\flags\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">absl_flags_private_handle_accessor.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">absl_flags_private_handle_accessor</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.lib</TargetExt>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\CppProjects\paddle_inference_3.0_cpu\paddle\include;D:\opencv\build\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\protobuf\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\glog\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\gflags\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\xxhash\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\zlib\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\onnxruntime\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\paddle2onnx\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\yaml-cpp\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\openvino\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\tbb\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\boost;D:\CppProjects\paddle_inference_3.0_cpu\third_party\eigen3;D:\CppProjects\MoonOcr\MoonOcr;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\mklml\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\onednn\include;D:\CppProjects\MoonOcr\MoonOcr\third_party\abseil-cpp;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /bigobj /bigobj</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <DisableSpecificWarnings>4005;4068;4180;4244;4267;4503;4800</DisableSpecificWarnings>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <OpenMPSupport>true</OpenMPSupport>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NOMINMAX;WIN32_LEAN_AND_MEAN;_CRT_SECURE_NO_WARNINGS;_SCL_SECURE_NO_WARNINGS;_ENABLE_EXTENDED_ALIGNED_STORAGE;ABSL_CONSUME_DLL;USE_MKL;GOOGLE_GLOG_DLL_DECL=;STATIC_LIB;YAML_CPP_STATIC_DEFINE;CMAKE_INTDIR="Debug"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;NOMINMAX;WIN32_LEAN_AND_MEAN;_CRT_SECURE_NO_WARNINGS;_SCL_SECURE_NO_WARNINGS;_ENABLE_EXTENDED_ALIGNED_STORAGE;ABSL_CONSUME_DLL;USE_MKL;GOOGLE_GLOG_DLL_DECL=;STATIC_LIB;YAML_CPP_STATIC_DEFINE;CMAKE_INTDIR=\"Debug\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\CppProjects\paddle_inference_3.0_cpu\paddle\include;D:\opencv\build\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\protobuf\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\glog\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\gflags\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\xxhash\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\zlib\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\onnxruntime\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\paddle2onnx\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\yaml-cpp\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\openvino\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\tbb\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\boost;D:\CppProjects\paddle_inference_3.0_cpu\third_party\eigen3;D:\CppProjects\MoonOcr\MoonOcr;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\mklml\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\onednn\include;D:\CppProjects\MoonOcr\MoonOcr\third_party\abseil-cpp;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\CppProjects\paddle_inference_3.0_cpu\paddle\include;D:\opencv\build\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\protobuf\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\glog\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\gflags\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\xxhash\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\zlib\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\onnxruntime\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\paddle2onnx\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\yaml-cpp\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\openvino\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\tbb\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\boost;D:\CppProjects\paddle_inference_3.0_cpu\third_party\eigen3;D:\CppProjects\MoonOcr\MoonOcr;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\mklml\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\onednn\include;D:\CppProjects\MoonOcr\MoonOcr\third_party\abseil-cpp;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\CppProjects\paddle_inference_3.0_cpu\paddle\include;D:\opencv\build\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\protobuf\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\glog\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\gflags\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\xxhash\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\zlib\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\onnxruntime\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\paddle2onnx\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\yaml-cpp\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\openvino\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\tbb\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\boost;D:\CppProjects\paddle_inference_3.0_cpu\third_party\eigen3;D:\CppProjects\MoonOcr\MoonOcr;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\mklml\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\onednn\include;D:\CppProjects\MoonOcr\MoonOcr\third_party\abseil-cpp;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /bigobj /bigobj</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <DisableSpecificWarnings>4005;4068;4180;4244;4267;4503;4800</DisableSpecificWarnings>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <OpenMPSupport>true</OpenMPSupport>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;NOMINMAX;WIN32_LEAN_AND_MEAN;_CRT_SECURE_NO_WARNINGS;_SCL_SECURE_NO_WARNINGS;_ENABLE_EXTENDED_ALIGNED_STORAGE;ABSL_CONSUME_DLL;USE_MKL;GOOGLE_GLOG_DLL_DECL=;STATIC_LIB;YAML_CPP_STATIC_DEFINE;CMAKE_INTDIR="Release"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;NOMINMAX;WIN32_LEAN_AND_MEAN;_CRT_SECURE_NO_WARNINGS;_SCL_SECURE_NO_WARNINGS;_ENABLE_EXTENDED_ALIGNED_STORAGE;ABSL_CONSUME_DLL;USE_MKL;GOOGLE_GLOG_DLL_DECL=;STATIC_LIB;YAML_CPP_STATIC_DEFINE;CMAKE_INTDIR=\"Release\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\CppProjects\paddle_inference_3.0_cpu\paddle\include;D:\opencv\build\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\protobuf\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\glog\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\gflags\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\xxhash\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\zlib\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\onnxruntime\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\paddle2onnx\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\yaml-cpp\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\openvino\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\tbb\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\boost;D:\CppProjects\paddle_inference_3.0_cpu\third_party\eigen3;D:\CppProjects\MoonOcr\MoonOcr;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\mklml\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\onednn\include;D:\CppProjects\MoonOcr\MoonOcr\third_party\abseil-cpp;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\CppProjects\paddle_inference_3.0_cpu\paddle\include;D:\opencv\build\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\protobuf\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\glog\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\gflags\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\xxhash\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\zlib\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\onnxruntime\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\paddle2onnx\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\yaml-cpp\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\openvino\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\tbb\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\boost;D:\CppProjects\paddle_inference_3.0_cpu\third_party\eigen3;D:\CppProjects\MoonOcr\MoonOcr;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\mklml\include;D:\CppProjects\paddle_inference_3.0_cpu\third_party\install\onednn\include;D:\CppProjects\MoonOcr\MoonOcr\third_party\abseil-cpp;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\CppProjects\MoonOcr\MoonOcr\third_party\abseil-cpp\absl\flags\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule D:/CppProjects/MoonOcr/MoonOcr/third_party/abseil-cpp/absl/flags/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"D:\Program Files\CMake\bin\cmake.exe" -SD:/CppProjects/MoonOcr/MoonOcr -BD:/CppProjects/MoonOcr/MoonOcr/build --check-stamp-file D:/CppProjects/MoonOcr/MoonOcr/build/third_party/abseil-cpp/absl/flags/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\CppProjects\MoonOcr\MoonOcr\build\third_party\abseil-cpp\absl\flags\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule D:/CppProjects/MoonOcr/MoonOcr/third_party/abseil-cpp/absl/flags/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"D:\Program Files\CMake\bin\cmake.exe" -SD:/CppProjects/MoonOcr/MoonOcr -BD:/CppProjects/MoonOcr/MoonOcr/build --check-stamp-file D:/CppProjects/MoonOcr/MoonOcr/build/third_party/abseil-cpp/absl/flags/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\CppProjects\MoonOcr\MoonOcr\build\third_party\abseil-cpp\absl\flags\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="D:\CppProjects\MoonOcr\MoonOcr\third_party\abseil-cpp\absl\flags\internal\private_handle_accessor.cc" />
+    <ClInclude Include="D:\CppProjects\MoonOcr\MoonOcr\third_party\abseil-cpp\absl\flags\internal\private_handle_accessor.h" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="D:\CppProjects\MoonOcr\MoonOcr\build\ZERO_CHECK.vcxproj">
+      <Project>{6E23E9BC-2E17-34FF-9590-EA4D37294FA9}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+    <ProjectReference Include="D:\CppProjects\MoonOcr\MoonOcr\build\third_party\abseil-cpp\absl\abseil_dll.vcxproj">
+      <Project>{879A3C81-FF29-332D-AA5A-E5E932F97997}</Project>
+      <Name>abseil_dll</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\CppProjects\MoonOcr\MoonOcr\build\third_party\abseil-cpp\absl\flags\absl_flags_commandlineflag.vcxproj">
+      <Project>{055B6D66-5E9E-368F-83D2-C3F6F948931C}</Project>
+      <Name>absl_flags_commandlineflag</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\CppProjects\MoonOcr\MoonOcr\build\third_party\abseil-cpp\absl\flags\absl_flags_commandlineflag_internal.vcxproj">
+      <Project>{44CC7D49-37FC-3FB1-B5EF-C2AC1640B389}</Project>
+      <Name>absl_flags_commandlineflag_internal</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

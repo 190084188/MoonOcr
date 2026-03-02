@@ -104,6 +104,9 @@ public:
   std::vector<std::unique_ptr<BaseCVResult>>
   Predict(const std::vector<std::string> &input) override;
 
+  std::vector<std::unique_ptr<BaseCVResult>>
+      Predict(const std::vector<cv::Mat>& images);
+
   std::vector<OCRPipelineResult> PipelineResult() const {
     return pipeline_result_vec_;
   };
@@ -154,6 +157,10 @@ public:
 
   std::vector<std::unique_ptr<BaseCVResult>>
   Predict(const std::vector<std::string> &input) override;
+
+  std::vector<std::unique_ptr<BaseCVResult>>
+      Predict(const std::vector<cv::Mat>& images);
+
 
 private:
   int thread_num_;

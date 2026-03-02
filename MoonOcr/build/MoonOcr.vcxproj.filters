@@ -1,0 +1,124 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="D:\CppProjects\MoonOcr\MoonOcr\MoonOcr.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\CppProjects\MoonOcr\MoonOcr\src\api\models\doc_img_orientation_classification.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\CppProjects\MoonOcr\MoonOcr\src\api\models\text_detection.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\CppProjects\MoonOcr\MoonOcr\src\api\models\text_image_unwarping.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\CppProjects\MoonOcr\MoonOcr\src\api\models\text_recognition.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\CppProjects\MoonOcr\MoonOcr\src\api\models\textline_orientation_classification.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\CppProjects\MoonOcr\MoonOcr\src\api\pipelines\doc_preprocessor.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\CppProjects\MoonOcr\MoonOcr\src\api\pipelines\ocr.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\CppProjects\MoonOcr\MoonOcr\src\base\base_batch_sampler.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\CppProjects\MoonOcr\MoonOcr\src\base\base_pipeline.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\CppProjects\MoonOcr\MoonOcr\src\base\base_predictor.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\CppProjects\MoonOcr\MoonOcr\src\common\image_batch_sampler.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\CppProjects\MoonOcr\MoonOcr\src\common\processors.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\CppProjects\MoonOcr\MoonOcr\src\common\static_infer.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\CppProjects\MoonOcr\MoonOcr\src\common\thread_pool.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\CppProjects\MoonOcr\MoonOcr\src\modules\image_classification\predictor.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\CppProjects\MoonOcr\MoonOcr\src\modules\image_classification\processors.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\CppProjects\MoonOcr\MoonOcr\src\modules\image_classification\result.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\CppProjects\MoonOcr\MoonOcr\src\modules\image_unwarping\predictor.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\CppProjects\MoonOcr\MoonOcr\src\modules\image_unwarping\processors.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\CppProjects\MoonOcr\MoonOcr\src\modules\image_unwarping\result.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\CppProjects\MoonOcr\MoonOcr\src\modules\text_detection\predictor.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\CppProjects\MoonOcr\MoonOcr\src\modules\text_detection\processors.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\CppProjects\MoonOcr\MoonOcr\src\modules\text_detection\result.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\CppProjects\MoonOcr\MoonOcr\src\modules\text_recognition\predictor.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\CppProjects\MoonOcr\MoonOcr\src\modules\text_recognition\processors.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\CppProjects\MoonOcr\MoonOcr\src\modules\text_recognition\result.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\CppProjects\MoonOcr\MoonOcr\src\pipelines\doc_preprocessor\pipeline.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\CppProjects\MoonOcr\MoonOcr\src\pipelines\doc_preprocessor\result.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\CppProjects\MoonOcr\MoonOcr\src\pipelines\ocr\pipeline.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\CppProjects\MoonOcr\MoonOcr\src\pipelines\ocr\result.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\CppProjects\MoonOcr\MoonOcr\src\utils\args.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\CppProjects\MoonOcr\MoonOcr\src\utils\ilogger.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\CppProjects\MoonOcr\MoonOcr\src\utils\mkldnn_blocklist.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\CppProjects\MoonOcr\MoonOcr\src\utils\pp_option.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\CppProjects\MoonOcr\MoonOcr\src\utils\utility.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\CppProjects\MoonOcr\MoonOcr\src\utils\yaml_config.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\CppProjects\MoonOcr\MoonOcr\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{75B006F7-0183-37ED-B9FD-42FA14CF9186}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
