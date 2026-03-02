@@ -21,21 +21,6 @@
     <ClInclude Include="pch.h">
       <Filter>头文件</Filter>
     </ClInclude>
-    <ClInclude Include="include\args.h">
-      <Filter>头文件</Filter>
-    </ClInclude>
-    <ClInclude Include="include\clipper.h">
-      <Filter>头文件</Filter>
-    </ClInclude>
-    <ClInclude Include="include\ocr_cls.h">
-      <Filter>头文件</Filter>
-    </ClInclude>
-    <ClInclude Include="include\ocr_det.h">
-      <Filter>头文件</Filter>
-    </ClInclude>
-    <ClInclude Include="include\ocr_rec.h">
-      <Filter>头文件</Filter>
-    </ClInclude>
     <ClInclude Include="include\paddle_analysis_config.h">
       <Filter>头文件</Filter>
     </ClInclude>
@@ -57,19 +42,127 @@
     <ClInclude Include="include\paddle_tensor.h">
       <Filter>头文件</Filter>
     </ClInclude>
-    <ClInclude Include="include\paddleocr.h">
-      <Filter>头文件</Filter>
-    </ClInclude>
-    <ClInclude Include="include\postprocess_op.h">
-      <Filter>头文件</Filter>
-    </ClInclude>
-    <ClInclude Include="include\preprocess_op.h">
-      <Filter>头文件</Filter>
-    </ClInclude>
-    <ClInclude Include="include\utility.h">
-      <Filter>头文件</Filter>
-    </ClInclude>
     <ClInclude Include="MoonOcr.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="src\api\models\doc_img_orientation_classification.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="src\api\models\text_detection.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="src\api\models\text_image_unwarping.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="src\api\models\text_recognition.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="src\api\models\textline_orientation_classification.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="src\api\pipelines\base.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="src\api\pipelines\doc_preprocessor.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="src\api\pipelines\ocr.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="src\base\base_batch_sampler.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="src\base\base_cv_result.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="src\base\base_pipeline.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="src\base\base_predictor.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="src\common\image_batch_sampler.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="src\common\parallel.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="src\common\processors.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="src\common\static_infer.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="src\common\thread_pool.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="src\modules\image_classification\predictor.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="src\modules\image_classification\processors.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="src\modules\image_classification\result.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="src\modules\image_unwarping\predictor.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="src\modules\image_unwarping\processors.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="src\modules\image_unwarping\result.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="src\modules\text_detection\predictor.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="src\modules\text_detection\processors.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="src\modules\text_detection\result.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="src\modules\text_recognition\predictor.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="src\modules\text_recognition\processors.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="src\modules\text_recognition\result.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="src\pipelines\doc_preprocessor\pipeline.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="src\pipelines\doc_preprocessor\result.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="src\pipelines\ocr\pipeline.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="src\pipelines\ocr\result.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="src\utils\args.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="src\utils\func_register.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="src\utils\ilogger.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="src\utils\mkldnn_blocklist.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="src\utils\pp_option.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="src\utils\utility.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="src\utils\yaml_config.h">
       <Filter>头文件</Filter>
     </ClInclude>
   </ItemGroup>
@@ -77,35 +170,120 @@
     <ClCompile Include="pch.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
-    <ClCompile Include="src\args.cpp">
-      <Filter>源文件</Filter>
-    </ClCompile>
-    <ClCompile Include="src\clipper.cpp">
-      <Filter>源文件</Filter>
-    </ClCompile>
-    <ClCompile Include="src\ocr_cls.cpp">
-      <Filter>源文件</Filter>
-    </ClCompile>
-    <ClCompile Include="src\ocr_det.cpp">
-      <Filter>源文件</Filter>
-    </ClCompile>
-    <ClCompile Include="src\ocr_rec.cpp">
-      <Filter>源文件</Filter>
-    </ClCompile>
-    <ClCompile Include="src\paddleocr.cpp">
-      <Filter>源文件</Filter>
-    </ClCompile>
-    <ClCompile Include="src\postprocess_op.cpp">
-      <Filter>源文件</Filter>
-    </ClCompile>
-    <ClCompile Include="src\preprocess_op.cpp">
-      <Filter>源文件</Filter>
-    </ClCompile>
-    <ClCompile Include="src\utility.cpp">
-      <Filter>源文件</Filter>
-    </ClCompile>
     <ClCompile Include="MoonOcr.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
+    <ClCompile Include="src\api\models\doc_img_orientation_classification.cc">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="src\api\models\text_detection.cc">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="src\api\models\text_image_unwarping.cc">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="src\api\models\text_recognition.cc">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="src\api\models\textline_orientation_classification.cc">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="src\api\pipelines\doc_preprocessor.cc">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="src\api\pipelines\ocr.cc">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="src\base\base_batch_sampler.cc">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="src\base\base_pipeline.cc">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="src\base\base_predictor.cc">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="src\common\image_batch_sampler.cc">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="src\common\processors.cc">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="src\common\static_infer.cc">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="src\common\thread_pool.cc">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="src\modules\image_classification\predictor.cc">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="src\modules\image_classification\processors.cc">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="src\modules\image_classification\result.cc">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="src\modules\image_unwarping\predictor.cc">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="src\modules\image_unwarping\processors.cc">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="src\modules\image_unwarping\result.cc">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="src\modules\text_detection\predictor.cc">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="src\modules\text_detection\processors.cc">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="src\modules\text_detection\result.cc">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="src\modules\text_recognition\predictor.cc">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="src\modules\text_recognition\processors.cc">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="src\modules\text_recognition\result.cc">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="src\pipelines\doc_preprocessor\pipeline.cc">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="src\pipelines\doc_preprocessor\result.cc">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="src\pipelines\ocr\pipeline.cc">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="src\pipelines\ocr\result.cc">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="src\utils\args.cc">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="src\utils\ilogger.cc">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="src\utils\mkldnn_blocklist.cc">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="src\utils\pp_option.cc">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="src\utils\utility.cc">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="src\utils\yaml_config.cc">
+      <Filter>源文件</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="src\configs\doc_preprocessor.yaml" />
+    <None Include="src\configs\OCR.yaml" />
   </ItemGroup>
 </Project>

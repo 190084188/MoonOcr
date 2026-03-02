@@ -140,12 +140,6 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClInclude Include="framework.h" />
-    <ClInclude Include="include\args.h" />
-    <ClInclude Include="include\clipper.h" />
-    <ClInclude Include="include\ocr_cls.h" />
-    <ClInclude Include="include\ocr_det.h" />
-    <ClInclude Include="include\ocr_rec.h" />
-    <ClInclude Include="include\paddleocr.h" />
     <ClInclude Include="include\paddle_analysis_config.h" />
     <ClInclude Include="include\paddle_api.h" />
     <ClInclude Include="include\paddle_inference_api.h" />
@@ -153,11 +147,48 @@
     <ClInclude Include="include\paddle_infer_declare.h" />
     <ClInclude Include="include\paddle_pass_builder.h" />
     <ClInclude Include="include\paddle_tensor.h" />
-    <ClInclude Include="include\postprocess_op.h" />
-    <ClInclude Include="include\preprocess_op.h" />
-    <ClInclude Include="include\utility.h" />
     <ClInclude Include="MoonOcr.h" />
     <ClInclude Include="pch.h" />
+    <ClInclude Include="src\api\models\doc_img_orientation_classification.h" />
+    <ClInclude Include="src\api\models\textline_orientation_classification.h" />
+    <ClInclude Include="src\api\models\text_detection.h" />
+    <ClInclude Include="src\api\models\text_image_unwarping.h" />
+    <ClInclude Include="src\api\models\text_recognition.h" />
+    <ClInclude Include="src\api\pipelines\base.h" />
+    <ClInclude Include="src\api\pipelines\doc_preprocessor.h" />
+    <ClInclude Include="src\api\pipelines\ocr.h" />
+    <ClInclude Include="src\base\base_batch_sampler.h" />
+    <ClInclude Include="src\base\base_cv_result.h" />
+    <ClInclude Include="src\base\base_pipeline.h" />
+    <ClInclude Include="src\base\base_predictor.h" />
+    <ClInclude Include="src\common\image_batch_sampler.h" />
+    <ClInclude Include="src\common\parallel.h" />
+    <ClInclude Include="src\common\processors.h" />
+    <ClInclude Include="src\common\static_infer.h" />
+    <ClInclude Include="src\common\thread_pool.h" />
+    <ClInclude Include="src\modules\image_classification\predictor.h" />
+    <ClInclude Include="src\modules\image_classification\processors.h" />
+    <ClInclude Include="src\modules\image_classification\result.h" />
+    <ClInclude Include="src\modules\image_unwarping\predictor.h" />
+    <ClInclude Include="src\modules\image_unwarping\processors.h" />
+    <ClInclude Include="src\modules\image_unwarping\result.h" />
+    <ClInclude Include="src\modules\text_detection\predictor.h" />
+    <ClInclude Include="src\modules\text_detection\processors.h" />
+    <ClInclude Include="src\modules\text_detection\result.h" />
+    <ClInclude Include="src\modules\text_recognition\predictor.h" />
+    <ClInclude Include="src\modules\text_recognition\processors.h" />
+    <ClInclude Include="src\modules\text_recognition\result.h" />
+    <ClInclude Include="src\pipelines\doc_preprocessor\pipeline.h" />
+    <ClInclude Include="src\pipelines\doc_preprocessor\result.h" />
+    <ClInclude Include="src\pipelines\ocr\pipeline.h" />
+    <ClInclude Include="src\pipelines\ocr\result.h" />
+    <ClInclude Include="src\utils\args.h" />
+    <ClInclude Include="src\utils\func_register.h" />
+    <ClInclude Include="src\utils\ilogger.h" />
+    <ClInclude Include="src\utils\mkldnn_blocklist.h" />
+    <ClInclude Include="src\utils\pp_option.h" />
+    <ClInclude Include="src\utils\utility.h" />
+    <ClInclude Include="src\utils\yaml_config.h" />
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="MoonOcr.cpp" />
@@ -167,15 +198,46 @@
       <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
       <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Create</PrecompiledHeader>
     </ClCompile>
-    <ClCompile Include="src\args.cpp" />
-    <ClCompile Include="src\clipper.cpp" />
-    <ClCompile Include="src\ocr_cls.cpp" />
-    <ClCompile Include="src\ocr_det.cpp" />
-    <ClCompile Include="src\ocr_rec.cpp" />
-    <ClCompile Include="src\paddleocr.cpp" />
-    <ClCompile Include="src\postprocess_op.cpp" />
-    <ClCompile Include="src\preprocess_op.cpp" />
-    <ClCompile Include="src\utility.cpp" />
+    <ClCompile Include="src\api\models\doc_img_orientation_classification.cc" />
+    <ClCompile Include="src\api\models\textline_orientation_classification.cc" />
+    <ClCompile Include="src\api\models\text_detection.cc" />
+    <ClCompile Include="src\api\models\text_image_unwarping.cc" />
+    <ClCompile Include="src\api\models\text_recognition.cc" />
+    <ClCompile Include="src\api\pipelines\doc_preprocessor.cc" />
+    <ClCompile Include="src\api\pipelines\ocr.cc" />
+    <ClCompile Include="src\base\base_batch_sampler.cc" />
+    <ClCompile Include="src\base\base_pipeline.cc" />
+    <ClCompile Include="src\base\base_predictor.cc" />
+    <ClCompile Include="src\common\image_batch_sampler.cc" />
+    <ClCompile Include="src\common\processors.cc" />
+    <ClCompile Include="src\common\static_infer.cc" />
+    <ClCompile Include="src\common\thread_pool.cc" />
+    <ClCompile Include="src\modules\image_classification\predictor.cc" />
+    <ClCompile Include="src\modules\image_classification\processors.cc" />
+    <ClCompile Include="src\modules\image_classification\result.cc" />
+    <ClCompile Include="src\modules\image_unwarping\predictor.cc" />
+    <ClCompile Include="src\modules\image_unwarping\processors.cc" />
+    <ClCompile Include="src\modules\image_unwarping\result.cc" />
+    <ClCompile Include="src\modules\text_detection\predictor.cc" />
+    <ClCompile Include="src\modules\text_detection\processors.cc" />
+    <ClCompile Include="src\modules\text_detection\result.cc" />
+    <ClCompile Include="src\modules\text_recognition\predictor.cc" />
+    <ClCompile Include="src\modules\text_recognition\processors.cc" />
+    <ClCompile Include="src\modules\text_recognition\result.cc" />
+    <ClCompile Include="src\pipelines\doc_preprocessor\pipeline.cc" />
+    <ClCompile Include="src\pipelines\doc_preprocessor\result.cc" />
+    <ClCompile Include="src\pipelines\ocr\pipeline.cc" />
+    <ClCompile Include="src\pipelines\ocr\result.cc" />
+    <ClCompile Include="src\utils\args.cc" />
+    <ClCompile Include="src\utils\ilogger.cc" />
+    <ClCompile Include="src\utils\mkldnn_blocklist.cc" />
+    <ClCompile Include="src\utils\pp_option.cc" />
+    <ClCompile Include="src\utils\utility.cc" />
+    <ClCompile Include="src\utils\yaml_config.cc" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="src\configs\doc_preprocessor.yaml" />
+    <None Include="src\configs\OCR.yaml" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
