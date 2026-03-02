@@ -362,8 +362,6 @@ MigrationBackup/
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
 
-./CsharpMoonOcrDemo/dlls
-./CsharpMoonOcrDemo/Models/*
-/MoonOcr/lib/common.dll
-/MoonOcr/lib/gflags_static.lib
-/MoonOcr/lib/common.dll.manifest
+/CsharpMoonOcrDemo/dlls/
+/CsharpMoonOcrDemo/Models/*
+/MoonOcr/lib/
