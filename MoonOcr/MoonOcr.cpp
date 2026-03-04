@@ -7,6 +7,81 @@
 #include "src/api/pipelines/ocr.h"
 #include "src/pipelines/ocr/result.h"
 
+// 添加错误日志输出函数
+// #include <fstream>
+// #include <iostream>
+// #include <sstream>
+// void LogError(const char* format, ...) {
+//    char buffer[1024];
+//    va_list args;
+//    va_start(args, format);
+//    vsprintf_s(buffer, sizeof(buffer), format, args);
+//    va_end(args);
+//
+//    // 输出到控制台
+//    std::cout << "[MoonOcr Error] " << buffer << std::endl;
+//
+//    // 也可以输出到文件
+//    std::ofstream logFile("MoonOcr.log", std::ios::app);
+//    if (logFile.is_open()) {
+//        logFile << "[MoonOcr Error] " << buffer << std::endl;
+//        logFile.close();
+//    }
+//}
+//
+//void LogInfo(const char* format, ...) {
+//    char buffer[1024];
+//    va_list args;
+//    va_start(args, format);
+//    vsprintf_s(buffer, sizeof(buffer), format, args);
+//    va_end(args);
+//
+//    // 输出到控制台
+//    std::cout << "[MoonOcr Info] " << buffer << std::endl;
+//
+//    // 也可以输出到文件
+//    std::ofstream logFile("MoonOcr.log", std::ios::app);
+//    if (logFile.is_open()) {
+//        logFile << "[MoonOcr Info] " << buffer << std::endl;
+//        logFile.close();
+//    }
+//}
+
+std::string g_dllDirectory;
+
+BOOL APIENTRY DllMain(HMODULE hModule,
+    DWORD  ul_reason_for_call,
+    LPVOID lpReserved) {
+    switch (ul_reason_for_call) {
+    case DLL_PROCESS_ATTACH: {
+        // DLL加载时获取自身目录
+        char dllPath[MAX_PATH];
+        if (GetModuleFileNameA(hModule, dllPath, MAX_PATH) > 0) {
+            std::string fullPath(dllPath);
+            size_t pos = fullPath.find_last_of("\\/");
+            if (pos != std::string::npos) {
+                g_dllDirectory = fullPath.substr(0, pos);
+            }
+        }
+        break;
+    }
+    case DLL_THREAD_ATTACH:
+    case DLL_THREAD_DETACH:
+    case DLL_PROCESS_DETACH:
+        break;
+    }
+    return TRUE;
+}
+
+// 获取配置文件的函数
+std::string GetDllPath() {
+    if (g_dllDirectory.empty()) {
+        return "";
+    }
+    return g_dllDirectory;
+}
+
+
 extern "C" {
 
     // 提取模型名字，PPOCR 3.4中为参数设置了默认值，会导致出现模型OCR
@@ -75,7 +150,15 @@ extern "C" {
         MoonFreeResult(result);
     }
 
-    // 核心初始化逻辑 (使用 v3.4 的 PaddleOCRParams)
+    // 初始化 (使用 v3.4 的 PaddleOCRParams,
+    // 必须要有
+    // text_detection_model_dir/
+    // text_detection_model_name/
+    // text_recognition_model_dir/
+    // text_recognition_model_name/
+    // textline_orientation_model_dir/
+    // textline_orientation_model_name/
+    // paddlex_config)
     MOON_API void* MoonInitEngine(const char* detModelDir, const char* clsModelDir, const char* recModelDir, const char* dictPath, bool enable_mkldnn) {
         PaddleOCRParams params;
 
@@ -108,6 +191,9 @@ extern "C" {
         }
         params.enable_mkldnn = enable_mkldnn;
 
+        // 设置paddlex_config,PPOCR引擎的初始化必须加载padllex_config，即OCR.yaml文件，否则会报错
+
+        params.paddlex_config = GetDllPath()+"\\configs\\OCR.yaml";
         // 返回全新的独立引擎指针
         return new PaddleOCR(params);
     }
@@ -138,7 +224,7 @@ extern "C" {
         // 3. 执行推理
         // ==========================================
         /*
-          【注意】: v3.4 默认的 Predict 只接受 std::string 图像路径参数。这里使用了一个重载的Predict(const cv::Mat& input) 的方法。
+            【注意】: v3.4 默认的 Predict 只接受 std::string 图像路径参数。这里使用了一个重载的Predict(const cv::Mat& input) 的方法。
         */
 
         std::vector<cv::Mat> imgs = { paddedMat };

@@ -21,10 +21,12 @@ _OCRPipeline::_OCRPipeline(const OCRPipelineParams &params)
   if (params.paddlex_config.has_value()) {
     if (params.paddlex_config.value().IsStr()) {
       config_ = YamlConfig(params.paddlex_config.value().GetStr());
-    } else {
+    } 
+    else {
       config_ = YamlConfig(params.paddlex_config.value().GetMap());
     }
-  } else {
+  } 
+  else {
     auto config_path = Utility::GetDefaultConfig("OCR");
     if (!config_path.ok()) {
       INFOE("Could not find OCR pipeline config file: %s",
@@ -51,7 +53,9 @@ _OCRPipeline::_OCRPipeline(const OCRPipelineParams &params)
   if (result_use_doc_orientation_classify.value() ||
       result_use_use_doc_unwarping.value()) {
     use_doc_preprocessor_ = true;
-  } else {
+  } 
+  else 
+  {
     use_doc_preprocessor_ = false;
   }
   if (use_doc_preprocessor_) {
@@ -165,7 +169,9 @@ _OCRPipeline::_OCRPipeline(const OCRPipelineParams &params)
         config_.GetFloat("TextDetection.unclip_ratio", 2.0).value();
     sort_boxes_ = ComponentsProcessor::SortQuadBoxes;
     crop_by_polys_ = std::unique_ptr<CropByPolys>(new CropByPolys("quad"));
-  } else if (text_type_ == "seal") {
+  } 
+  else if (text_type_ == "seal") 
+  {
     params_det.limit_side_len =
         config_.GetInt("TextDetection.limit_side_len", 736).value();
     params_det.limit_type =
@@ -179,7 +185,9 @@ _OCRPipeline::_OCRPipeline(const OCRPipelineParams &params)
         config_.GetFloat("TextDetection.unclip_ratio", 0.5).value();
     sort_boxes_ = ComponentsProcessor::SortPolyBoxes;
     crop_by_polys_ = std::unique_ptr<CropByPolys>(new CropByPolys("poly"));
-  } else {
+  }
+  else 
+  {
     INFOE("Unsupported text type We %s", text_type.value().c_str());
     exit(-1);
   }
@@ -675,6 +683,7 @@ OCRPipeline::Predict(const std::vector<cv::Mat>& images) {
     }
     return {};
 }
+
 void _OCRPipeline::OverrideConfig() {
   auto &data = config_.Data();
   if (params_.doc_orientation_classify_model_name.has_value()) {
